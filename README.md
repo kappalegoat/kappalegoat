@@ -1,11 +1,12 @@
 <a href="https://jackh.lelite.ovh/"><img src="assets/hero.svg" alt="Jack H., développeur web à Marseille. Je construis des sites qui tiennent la route. 6 projets en ligne, 20+ bots en production, 30+ services auto-hébergés." width="100%"></a>
 
-<p align="center">
-  <a href="https://jackh.lelite.ovh/"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge&logo=googlechrome&logoColor=0A0A0B" alt="Portfolio"></a>
-  <a href="https://kappa.lelite.ovh/"><img src="https://img.shields.io/badge/Kappa_OS-0A0A0B?style=for-the-badge&logo=gnometerminal&logoColor=FF5A1F" alt="Kappa OS"></a>
-  <a href="https://github.com/LT-Elite"><img src="https://img.shields.io/badge/LT_%7C_%C3%89LITE-0A0A0B?style=for-the-badge&logo=github&logoColor=FF5A1F" alt="LT | ÉLITE"></a>
-  <a href="mailto:hello@lelite.ovh"><img src="https://img.shields.io/badge/hello%40lelite.ovh-0A0A0B?style=for-the-badge&logo=maildotru&logoColor=FF5A1F" alt="hello@lelite.ovh"></a>
-</p>
+<p align="center"><a href="https://jackh.lelite.ovh/"><img src="assets/b-site.svg" alt="Portfolio" width="25%"></a><a href="https://kappa.lelite.ovh/"><img src="assets/b-os.svg" alt="Kappa OS" width="25%"></a><a href="https://github.com/LT-Elite"><img src="assets/b-lt.svg" alt="LT | ÉLITE" width="25%"></a><a href="mailto:hello@lelite.ovh"><img src="assets/b-mail.svg" alt="Contact : hello@lelite.ovh" width="25%"></a></p>
+
+## En direct
+
+<img src="assets/activity.svg" alt="Mon calendrier de contributions sur un an, mis à jour automatiquement" width="100%">
+
+<img src="assets/work.svg" alt="Les jours où je suis le plus actif et les projets sur lesquels je travaille" width="100%">
 
 ## Des projets réels
 
@@ -24,11 +25,11 @@
 
 ## L'équipe
 
-<a href="https://github.com/LT-Elite"><img src="assets/org.svg" alt="Mon orga : LT | ÉLITE. Build, Host, Automate. Avec Mathmaff, Curl2z, romainred1825 et HumanQueen." width="100%"></a>
+<a href="https://github.com/LT-Elite"><img src="assets/org.svg" alt="Mon orga : LT | ÉLITE. Build, Host, Automate. Avec Mathmaff, Curl2z, romainred1825 et HumanQueen, et nos projets les plus actifs." width="100%"></a>
 
 ## La stack
 
-<img src="assets/stack.svg" alt="Next.js, React, TypeScript, Node.js, Express, Fastify, Three.js, GLSL, Tailwind, Stripe, discord.js, Go, MySQL, nginx, Docker, Linux, Cloudflare, Brevo, SEO, pm2" width="100%">
+<img src="assets/stack.svg" alt="TypeScript, React, Next.js, Node.js, Three.js, Tailwind, Go, Python, Express, Fastify, discord.js, Discord, MySQL, Docker, nginx, Linux, Cloudflare, Stripe, Brevo, pm2, OpenGL, GitHub Actions" width="100%">
 
 <br>
 

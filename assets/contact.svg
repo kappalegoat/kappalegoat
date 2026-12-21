@@ -3,10 +3,10 @@
 .sans{font-family:f-sans,Inter,system-ui,sans-serif}.serif{font-family:f-serif,Georgia,serif;font-style:normal}.mono{font-family:f-mono,ui-monospace,monospace;font-weight:500}
 
 @media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.in{animation:none!important}}</style>
-<defs><clipPath id="frame"><rect width="880" height="210" rx="22"/></clipPath></defs>
+<defs><clipPath id="frame"><rect x="0" width="880" height="210" rx="22"/></clipPath></defs>
 <g clip-path="url(#frame)"><rect width="880" height="210" fill="#0A0A0B"/>
 <radialGradient id="g"><stop stop-color="#FF5A1F" stop-opacity="0.34"/><stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/></radialGradient><circle cx="440" cy="230" r="330" fill="url(#g)"/>
 <text x="440" y="96" text-anchor="middle" font-size="58" fill="#F4F1EA"><tspan class="sans" font-weight="700" letter-spacing="-2.500">Un projet ?</tspan><tspan class="serif" font-size="66" fill="#FF5A1F" dx="16">Parlons-en.</tspan></text>
 <rect x="320" y="126" width="240" height="46" rx="23" fill="#FF5A1F"/><text class="sans" x="440" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#0A0A0B">hello@lelite.ovh ↗</text>
-</g><rect x=".5" y=".5" width="879" height="209" rx="21.5" fill="none" stroke="#FFF" stroke-opacity=".1"/>
+</g><rect x="0.5" y=".5" width="879" height="209" rx="21.5" fill="none" stroke="#FFF" stroke-opacity=".1"/>
 </svg>
